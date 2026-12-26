@@ -1,0 +1,7 @@
+{
+  "name": "StudentHome - Premium Student Housing Platform",
+  "description": "A comprehensive student-focused real estate platform featuring occupancy tracking, multi-language support, messaging, and advanced property filtering.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

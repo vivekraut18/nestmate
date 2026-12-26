@@ -1,0 +1,79 @@
+/* VStay Design System Tokens — Warm Architectural Editorial */
+
+:root {
+  /* Palette — Surfaces */
+  --bg-canvas: #f8f6f2;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1ede6;
+  --bg-muted: #e9e4db;
+  --bg-ink: #171614;
+  --bg-ink-soft: #252320;
+  --bg-glass: rgba(248, 246, 242, 0.84);
+
+  /* Palette — Text */
+  --text-primary: #171614;
+  --text-secondary: #57524a;
+  --text-muted: #847e74;
+  --text-inverse: #faf8f5;
+  --text-inverse-muted: #b8b1a6;
+
+  /* Palette — Borders */
+  --border-subtle: #ebe6dd;
+  --border-default: #ddd6ca;
+  --border-strong: #c5bdb0;
+
+  /* Brand — Forest Teal */
+  --brand-600: #0f4c3a;
+  --brand-700: #0b3a2c;
+  --brand-500: #176951;
+  --brand-100: #dcebe5;
+  --brand-50: #eef5f2;
+
+  /* Accent — Terracotta */
+  --accent-600: #c84b2c;
+  --accent-500: #df5e3c;
+  --accent-100: #fce6df;
+  --accent-50: #fdf3ef;
+
+  /* Semantic */
+  --success-600: #15803d;
+  --success-50: #edf8f1;
+  --warning-600: #b45309;
+  --warning-50: #fef6e7;
+  --danger-600: #b91c1c;
+  --danger-50: #fef1f1;
+  --info-600: #1d4ed8;
+  --info-50: #eff4fe;
+  --female-text: #a21c5a;
+  --female-bg: #fdf0f5;
+  --male-text: #1e4b8c;
+  --male-bg: #eef4fc;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(23, 22, 20, 0.04);
+  --shadow-sm: 0 2px 8px rgba(23, 22, 20, 0.05), 0 1px 2px rgba(23, 22, 20, 0.03);
+  --shadow-md: 0 8px 24px rgba(23, 22, 20, 0.07), 0 2px 6px rgba(23, 22, 20, 0.04);
+  --shadow-lg: 0 20px 48px rgba(23, 22, 20, 0.1), 0 4px 12px rgba(23, 22, 20, 0.05);
+  --shadow-brand: 0 8px 22px rgba(15, 76, 58, 0.22);
+
+  /* Layout */
+  --container-max: 1280px;
+  --nav-height: 70px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 160ms var(--ease-out);
+  --transition-base: 260ms var(--ease-out);
+}
